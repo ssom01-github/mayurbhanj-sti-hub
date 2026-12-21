@@ -1,0 +1,26 @@
+{
+  "_help": "Study villages, same list as the survey app (lib/data/mayurbhanj_data.dart). Add or rename villages here; the tables on the Introduction and Appendix pages update automatically.",
+  "district": "Mayurbhanj",
+  "state": "Odisha",
+  "blocks": [
+    {
+      "name": "Rairangpur",
+      "gramPanchayats": [
+        { "name": "Bhalubasa", "villages": ["Neuti", "Bhalubasa", "Budamara", "Podadiha", "Sunaposi"] },
+        { "name": "Purunapani", "villages": ["Sansimila", "Ranipal", "Dandabose", "Tamalbandh", "Dubulbeda"] }
+      ]
+    },
+    {
+      "name": "Kusumi",
+      "gramPanchayats": [
+        { "name": "Uperbeda", "villages": ["Edelbeda", "Uperbeda", "Rangamatia", "Dubulabeda", "Chahalapada"] }
+      ]
+    },
+    {
+      "name": "Samakhunta",
+      "gramPanchayats": [
+        { "name": "Kuchilaghati", "villages": ["Kakarpani", "Jhinei", "Tarajodi", "Kuchilaghati", "Godipokhari"] }
+      ]
+    }
+  ]
+}

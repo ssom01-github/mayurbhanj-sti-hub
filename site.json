@@ -1,0 +1,50 @@
+{
+  "title": "Mayurbhanj STI Hub",
+  "subtitle": "Community-based Capacity Building and Scientific Interventions for Sustainable Livelihood in Mayurbhanj District, Odisha – Phase I",
+  "funder": "SEED Division, Department of Science and Technology (DST), Government of India, under the STI Hubs for Development of Scheduled Tribe Communities programme",
+  "institute": "Indian Institute of Technology Kharagpur, with Mayurbhanj Biological Research (MBR), Baripada, as NGO partner",
+  "team": "Principal Investigator: Dr. Sayak Roychowdhury (ISE) · Joint PI: Prof. Bhagirath Behera (HSS) · Co-PIs: Prof. Pulak Mishra (HSS), Prof. Soumya Kanti Ghosh (CSE) · Dr. Pritha Datta (Rekhi Centre, RCoESoH) · Project staff: Anuj Yadav, Somrupa Sarkar, Sakir Laskar, Bikram Mohanty, Suresh Das",
+  "lastUpdated": "17 December 2026",
+  "tabs": [
+    {
+      "id": "introduction",
+      "label": "Introduction",
+      "file": "content/01-introduction.md"
+    },
+    {
+      "id": "secondary-data",
+      "label": "Secondary Data",
+      "file": "content/02-secondary-data.md"
+    },
+    {
+      "id": "field-observation",
+      "label": "Field Observation",
+      "file": "content/03-field-observation.md"
+    },
+    {
+      "id": "workshops",
+      "label": "Workshops",
+      "file": "content/04-workshops.md"
+    },
+    {
+      "id": "follow-up-visits",
+      "label": "Follow-up Visits",
+      "file": "content/06-follow-up-visits.md"
+    },
+    {
+      "id": "challenges",
+      "label": "Challenges & Opportunities",
+      "file": "content/07-challenges-opportunities.md"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion & Future Work",
+      "file": "content/08-conclusion.md"
+    },
+    {
+      "id": "appendix",
+      "label": "Appendix",
+      "file": "content/09-appendix.md"
+    }
+  ]
+}

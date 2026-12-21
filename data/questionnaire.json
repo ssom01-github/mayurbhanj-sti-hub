@@ -1,0 +1,105 @@
+{
+  "_help": "Community asset questionnaire, taken from the Mayurbhanj survey app (Sections A–F). 'asked' describes what is recorded for each item in the list.",
+  "sections": [
+    {
+      "title": "Survey information",
+      "parts": [
+        {
+          "title": "Identification",
+          "items": ["Survey ID", "Survey date", "Surveyor name and ID", "District", "Block", "Gram Panchayat", "Village", "GPS location (latitude, longitude)", "Photograph"]
+        }
+      ]
+    },
+    {
+      "title": "Section A – Village demographic and social profile",
+      "parts": [
+        {
+          "title": "A1. Basic village information",
+          "items": ["Total households", "Total population", "Male population (%)", "Female population (%)", "Male literacy (%)", "Female literacy (%)"]
+        },
+        {
+          "title": "A2.1. Social composition",
+          "asked": "Recorded as percentage or number of households/population.",
+          "items": ["Scheduled Tribes (ST)", "Scheduled Castes (SC)", "Other Backward Classes (OBC)", "General"]
+        },
+        {
+          "title": "A2.2. Community-based organisations / groups",
+          "asked": "Whether present, and number of each.",
+          "items": ["Self-Help Groups (SHGs)", "Club / Sangh / Samiti", "Farmer groups / FPOs", "Women's groups", "Cooperative societies", "Other (with details)"]
+        }
+      ]
+    },
+    {
+      "title": "Section B – Community assets and natural resources",
+      "parts": [
+        {
+          "title": "B1. Common land / natural resources",
+          "asked": "For each resource: total area and unit, ownership / management, details.",
+          "items": ["Grazing / common pasture", "Community / forest land", "Cultivable common land", "Forest area used by community", "Orchard / horticultural common land", "Other common natural resource"]
+        },
+        {
+          "title": "B1. Uses of common natural resources",
+          "items": ["Grazing", "Fuelwood", "NTFP collection", "Fodder", "Agriculture", "Water collection", "Fishing", "Other"]
+        },
+        {
+          "title": "B2. Water resources",
+          "asked": "For each source: number of units, number functional, seasonality, ownership / management.",
+          "items": ["Pond", "Tank / reservoir", "Community well", "Tubewell / borewell", "River / stream", "Check dam", "Canal", "Other"]
+        },
+        {
+          "title": "B2. Uses of water resources",
+          "items": ["Drinking", "Irrigation", "Livestock", "Fishing", "Domestic", "Groundwater recharge", "Other"]
+        },
+        {
+          "title": "B3. Condition and trend of resources",
+          "asked": "Condition: Good / Moderate / Poor. Trend: Improving / Stable / Declining.",
+          "items": ["Forest", "Grazing land", "Water bodies", "Groundwater", "Soil quality", "Biodiversity"]
+        }
+      ]
+    },
+    {
+      "title": "Section C – Community and social infrastructure",
+      "parts": [
+        {
+          "title": "C1. Facilities and assets in or near the village",
+          "asked": "For each facility: number available, details.",
+          "items": ["Community hall", "Bank", "Post office", "Police station", "Hotel / guest house / resort", "Eateries / restaurants", "Tourist spot", "Playground", "Panchayat building", "Anganwadi centre", "Primary school", "Secondary / higher secondary school", "Training / coaching centre", "Health centre", "Ration shop (PDS)", "Veterinary centre", "Community drinking water facility", "Community toilet", "Common Service Centre (CSC)", "Other facility / asset"]
+        }
+      ]
+    },
+    {
+      "title": "Section D – Market and economic access",
+      "parts": [
+        {
+          "title": "D1. Market access",
+          "asked": "Whether a regular market is available; for each market: number, distance (with unit), frequency.",
+          "items": ["Village / local market", "Weekly market / haat", "Agricultural market", "Livestock market", "Other"]
+        },
+        {
+          "title": "D2. Community production infrastructure",
+          "items": ["Storage / warehouse", "Agricultural processing unit", "Rice mill", "Flour / oil processing unit", "Cold storage", "Dairy collection centre", "FPO / cooperative facility", "Factory", "Mines"]
+        }
+      ]
+    },
+    {
+      "title": "Section E – Transport, communication and digital connectivity",
+      "parts": [
+        {
+          "title": "E1. Connectivity infrastructure",
+          "asked": "For each item: available (yes/no), condition, details.",
+          "items": ["All-weather road", "Internal village road", "Public transport", "Nearest bus stop", "Nearest railway station", "Mobile network"]
+        }
+      ]
+    },
+    {
+      "title": "Section F – Electricity, solar and energy assets",
+      "parts": [
+        {
+          "title": "F1. Energy assets",
+          "asked": "For each asset: exists (yes/no), number, whether functional.",
+          "items": ["Grid electricity connection", "Solar street lights", "Community solar system", "Solar water pump", "Solar irrigation system", "Solar-powered drinking water system", "Biogas plant / community system", "Other renewable-energy asset"]
+        }
+      ]
+    }
+  ]
+}

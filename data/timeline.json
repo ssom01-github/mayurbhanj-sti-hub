@@ -1,0 +1,114 @@
+{
+  "_help": "status must be one of: completed, in-progress, planned. Dates in 'activities' use YYYY-MM (e.g. 2026-04). The project was approved by DST in February 2026 and runs for 18 months (month 0 = February 2026). Source: Phase I report, Tables 1.6, 1.8 and 1.9.",
+
+  "milestones": [
+    {
+      "title": "Project approved by DST",
+      "date": "February 2026",
+      "status": "completed",
+      "description": "Approved under the STI Hubs for Development of Scheduled Tribe Communities programme, SEED Division, DST. Duration 18 months; budget ₹56,18,400."
+    },
+    {
+      "title": "Project inception meeting",
+      "date": "26 February 2026",
+      "status": "completed",
+      "description": "Meeting with the Sub-Collector, CDO Mayurbhanj, BDOs of Rairangpur and Kusumi, NABARD and line departments at the Sub-Collector's Office, Rairangpur."
+    },
+    {
+      "title": "Project inception workshop",
+      "date": "11 March 2026",
+      "status": "completed",
+      "description": "Demonstration of agro-food processing and solar technologies, data infrastructure session and community engagement session at the Sub-Collector's Office, Rairangpur."
+    },
+    {
+      "title": "Training on ethical community engagement protocols",
+      "date": "23 June, 30 September and 30 October 2026",
+      "status": "completed",
+      "description": "Three training sessions for the project team before and during field work."
+    },
+    {
+      "title": "Community engagement in Kuchilaghati GP",
+      "date": "7 August 2026",
+      "status": "completed",
+      "description": "Engagement and resource mapping in Godipokhari, Tarajodi, Kuchilaghati, Jhinei and Kakarpani (Samakhunta block)."
+    },
+    {
+      "title": "Visit to Krishi Vigyan Kendra, Mayurbhanj",
+      "date": "13 August 2026",
+      "status": "completed",
+      "description": "Interaction on agricultural extension and livelihood diversification."
+    },
+    {
+      "title": "Field visits and ADM meeting",
+      "date": "17 September 2026",
+      "status": "completed",
+      "description": "Podadiha (Bhalubasa GP) and Uperbeda GP representatives; meeting at the ADM Office."
+    },
+    {
+      "title": "Transect walk and resource mapping in Sansimila; BDO Rairangpur meeting",
+      "date": "1 October 2026",
+      "status": "completed",
+      "description": "Participatory resource mapping in Sansimila (Purunapani GP); meetings at the ADM Office and BDO Rairangpur."
+    },
+    {
+      "title": "Integrated farming field visit",
+      "date": "9 October 2026",
+      "status": "completed",
+      "description": "Documentation of a household integrated farming enterprise in Rangamatia."
+    },
+    {
+      "title": "Stakeholder Interaction and Knowledge Dissemination Workshop",
+      "date": "14 October 2026",
+      "status": "completed",
+      "description": "Held at IIT Kharagpur with government officials, NGOs, local stakeholders, academics and researchers."
+    },
+    {
+      "title": "Mushroom cultivation follow-up visit; BDO Samakhunta meeting",
+      "date": "30 October 2026",
+      "status": "completed",
+      "description": "Visit to the Maa Saraswati Women's SHG and individual growers in Dangar Sahi, Gundihudi GP."
+    },
+    {
+      "title": "Entry meeting with BDO Kusumi",
+      "date": "17 November 2026",
+      "status": "completed",
+      "description": "Completes entry meetings with all three block offices."
+    },
+    {
+      "title": "Phase I report submitted",
+      "date": "November 2026",
+      "status": "completed",
+      "description": "Report covering secondary data, assessments of all 20 villages, workshops and livelihood case studies."
+    },
+    {
+      "title": "Household survey completion and analysis",
+      "date": "Ongoing",
+      "status": "in-progress",
+      "description": "Pilot of 50+ households done in Samakhunta; survey being extended across the 20 villages by field enumerators."
+    },
+    {
+      "title": "Capacity-building workshops and trader meetings",
+      "date": "Next phase",
+      "status": "planned",
+      "description": "Two or more workshops on agro-processing, packaging and entrepreneurship; consultations with traders and market stakeholders."
+    },
+    {
+      "title": "Value and supply chain recommendations",
+      "date": "Months 14–18 (2027)",
+      "status": "planned",
+      "description": "Objective 4: recommendations for value and supply chains, validated through a market survey."
+    }
+  ],
+
+  "activities": [
+    { "name": "Inception meeting and workshop", "start": "2026-02", "end": "2026-03", "status": "completed" },
+    { "name": "Obj. 1: Resource maps, traditional knowledge and data infrastructure (months 0–6)", "start": "2026-02", "end": "2026-08", "status": "in-progress" },
+    { "name": "Obj. 2: Comprehensive need assessment (months 0–6)", "start": "2026-02", "end": "2026-08", "status": "in-progress" },
+    { "name": "Ethical community engagement training", "start": "2026-06", "end": "2026-10", "status": "completed" },
+    { "name": "Community engagement, PRA and resource mapping in 20 villages", "start": "2026-08", "end": "2026-10", "status": "completed" },
+    { "name": "Entry meetings with ADM and block offices", "start": "2026-09", "end": "2026-11", "status": "completed" },
+    { "name": "Knowledge dissemination workshop and livelihood case studies", "start": "2026-10", "end": "2026-10", "status": "completed" },
+    { "name": "Obj. 3: Livelihood framework, workshops and training (months 6–18)", "start": "2026-08", "end": "2027-08", "status": "in-progress" },
+    { "name": "Obj. 4: Value and supply chain recommendations (months 14–18)", "start": "2027-04", "end": "2027-08", "status": "planned" }
+  ]
+}

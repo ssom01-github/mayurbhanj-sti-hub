@@ -1,0 +1,455 @@
+{
+  "_help": "To add a photo: copy the image into assets/photos/<album-id>/ and add an entry to that album's 'photos' list, e.g. { \"src\": \"assets/photos/entry-meetings/neuti-01.jpg\", \"caption\": \"Entry meeting with villagers\", \"village\": \"Neuti, Bhalubasa GP\", \"date\": \"12 Dec 2026\" }. Resize photos to about 1600 px wide (under 500 KB) before adding. New albums can be added here and shown on any page with <div data-component=\"gallery\" data-album=\"<album-id>\"></div>.",
+  "albums": {
+    "entry-meetings": {
+      "title": "Entry and inception meetings",
+      "description": "Inception meeting with the district administration, block offices and NABARD at the Sub-Collector's Office, Rairangpur.",
+      "photos": [
+        {
+          "src": "assets/photos/entry-meetings/sub-collector-s-office-rairangpur-01.jpg",
+          "caption": "Project inception meeting with the district administration",
+          "village": "Sub-Collector's Office, Rairangpur",
+          "date": "26 Feb 2026"
+        },
+        {
+          "src": "assets/photos/entry-meetings/sub-collector-s-office-rairangpur-02.jpg",
+          "caption": "Project inception meeting with the district administration",
+          "village": "Sub-Collector's Office, Rairangpur",
+          "date": "26 Feb 2026"
+        },
+        {
+          "src": "assets/photos/entry-meetings/sub-collector-s-office-rairangpur-03.jpg",
+          "caption": "Project inception meeting with the district administration",
+          "village": "Sub-Collector's Office, Rairangpur",
+          "date": "26 Feb 2026"
+        },
+        {
+          "src": "assets/photos/entry-meetings/sub-collector-s-office-rairangpur-04.jpg",
+          "caption": "Project inception meeting with the district administration",
+          "village": "Sub-Collector's Office, Rairangpur",
+          "date": "26 Feb 2026"
+        }
+      ]
+    },
+    "field-visits": {
+      "title": "Community engagement in the villages",
+      "description": "Village meetings held during October–November 2026 for the community-level and community asset questionnaires.",
+      "photos": [
+        {
+          "src": "assets/photos/field-visits/neuti-bhalubasa-gp-01.jpg",
+          "caption": "Community engagement",
+          "village": "Neuti, Bhalubasa GP",
+          "date": "14 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/neuti-bhalubasa-gp-02.jpg",
+          "caption": "Community engagement",
+          "village": "Neuti, Bhalubasa GP",
+          "date": "14 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/bhalubasa-bhalubasa-gp-03.jpg",
+          "caption": "Community engagement",
+          "village": "Bhalubasa, Bhalubasa GP",
+          "date": "16 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/bhalubasa-bhalubasa-gp-04.jpg",
+          "caption": "Community engagement",
+          "village": "Bhalubasa, Bhalubasa GP",
+          "date": "16 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/budamara-bhalubasa-gp-05.jpg",
+          "caption": "Community engagement",
+          "village": "Budamara, Bhalubasa GP",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/field-visits/budamara-bhalubasa-gp-06.jpg",
+          "caption": "Community engagement",
+          "village": "Budamara, Bhalubasa GP",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/field-visits/podadiha-bhalubasa-gp-07.jpg",
+          "caption": "Community engagement",
+          "village": "Podadiha, Bhalubasa GP",
+          "date": "13 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/sunaposi-bhalubasa-gp-08.jpg",
+          "caption": "Community engagement",
+          "village": "Sunaposi, Bhalubasa GP",
+          "date": "12 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/sansimila-purunapani-gp-09.jpg",
+          "caption": "Community engagement",
+          "village": "Sansimila, Purunapani GP",
+          "date": "15 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/sansimila-purunapani-gp-10.jpg",
+          "caption": "Community engagement",
+          "village": "Sansimila, Purunapani GP",
+          "date": "15 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/ranipal-purunapani-gp-11.jpg",
+          "caption": "Community engagement",
+          "village": "Ranipal, Purunapani GP",
+          "date": "4 Nov 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/ranipal-purunapani-gp-12.jpg",
+          "caption": "Community engagement",
+          "village": "Ranipal, Purunapani GP",
+          "date": "4 Nov 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/dubulbeda-purunapani-gp-13.jpg",
+          "caption": "Community engagement",
+          "village": "Dubulbeda, Purunapani GP",
+          "date": "14 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/dubulbeda-purunapani-gp-14.jpg",
+          "caption": "Community engagement",
+          "village": "Dubulbeda, Purunapani GP",
+          "date": "14 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/tamalbandh-purunapani-gp-15.jpg",
+          "caption": "Community engagement",
+          "village": "Tamalbandh, Purunapani GP",
+          "date": "15 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/tamalbandh-purunapani-gp-16.jpg",
+          "caption": "Community engagement",
+          "village": "Tamalbandh, Purunapani GP",
+          "date": "15 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/kakarpani-kuchilaghati-gp-17.jpg",
+          "caption": "Community engagement",
+          "village": "Kakarpani, Kuchilaghati GP",
+          "date": "8 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/jhinei-kuchilaghati-gp-18.jpg",
+          "caption": "Community engagement",
+          "village": "Jhinei, Kuchilaghati GP",
+          "date": "8 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/jhinei-kuchilaghati-gp-19.jpg",
+          "caption": "Community engagement",
+          "village": "Jhinei, Kuchilaghati GP",
+          "date": "8 Oct 2026"
+        },
+        {
+          "src": "assets/photos/field-visits/tarajodi-kuchilaghati-gp-20.jpg",
+          "caption": "Community engagement",
+          "village": "Tarajodi, Kuchilaghati GP",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/field-visits/kuchilaghati-kuchilaghati-gp-21.jpg",
+          "caption": "Community engagement",
+          "village": "Kuchilaghati, Kuchilaghati GP",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/field-visits/kuchilaghati-kuchilaghati-gp-22.jpg",
+          "caption": "Community engagement",
+          "village": "Kuchilaghati, Kuchilaghati GP",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/field-visits/godipokhari-kuchilaghati-gp-23.jpg",
+          "caption": "Community engagement",
+          "village": "Godipokhari, Kuchilaghati GP",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/field-visits/godipokhari-kuchilaghati-gp-24.jpg",
+          "caption": "Community engagement",
+          "village": "Godipokhari, Kuchilaghati GP",
+          "date": ""
+        }
+      ]
+    },
+    "resource-mapping": {
+      "title": "Participatory resource mapping",
+      "description": "Resource maps drawn by villagers showing houses, roads, fields, ponds, forests, schools and other community assets.",
+      "photos": [
+        {
+          "src": "assets/photos/resource-mapping/tarajodi-01.jpg",
+          "caption": "Villagers drawing the resource map",
+          "village": "Tarajodi",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/neuti-02.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Neuti",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/bhalubasa-03.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Bhalubasa",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/budamara-04.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Budamara",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/podadiha-05.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Podadiha",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/sunaposi-06.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Sunaposi",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/sansimila-07.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Sansimila",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/ranipal-08.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Ranipal",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/dubulbeda-09.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Dubulbeda",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/tamalbandh-10.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Tamalbandh",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/edelbeda-11.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Edelbeda",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/uperbeda-12.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Uperbeda",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/rangamatia-13.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Rangamatia",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/dubulabeda-14.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Dubulabeda",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/chahalapada-15.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Chahalapada",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/kakarpani-16.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Kakarpani",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/jhinei-17.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Jhinei",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/tarajodi-18.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Tarajodi",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/kuchilaghati-19.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Kuchilaghati",
+          "date": ""
+        },
+        {
+          "src": "assets/photos/resource-mapping/godipokhari-20.jpg",
+          "caption": "Resource map drawn by villagers",
+          "village": "Godipokhari",
+          "date": ""
+        }
+      ]
+    },
+    "inception-workshop": {
+      "title": "Inception workshop, 11 March 2026",
+      "description": "Project inception workshop and demonstration of technological interventions, Sub-Collector's Office, Rairangpur.",
+      "photos": [
+        {
+          "src": "assets/photos/inception-workshop/sub-collector-s-office-rairangpur-01.jpg",
+          "caption": "Introductory session",
+          "village": "Sub-Collector's Office, Rairangpur",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/inception-workshop/sub-collector-s-office-rairangpur-02.jpg",
+          "caption": "Presentation on agro-food processing",
+          "village": "Sub-Collector's Office, Rairangpur",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/inception-workshop/sub-collector-s-office-rairangpur-03.jpg",
+          "caption": "Demonstration of low-cost solar-powered devices",
+          "village": "Sub-Collector's Office, Rairangpur",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/inception-workshop/sub-collector-s-office-rairangpur-04.jpg",
+          "caption": "Community engagement session",
+          "village": "Sub-Collector's Office, Rairangpur",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/inception-workshop/sub-collector-s-office-rairangpur-05.jpg",
+          "caption": "Interactive session with the district administration",
+          "village": "Sub-Collector's Office, Rairangpur",
+          "date": "11 Mar 2026"
+        }
+      ]
+    },
+    "dissemination-workshop": {
+      "title": "Knowledge dissemination workshop, 14 October 2026",
+      "description": "Stakeholder Interaction and Knowledge Dissemination Workshop at IIT Kharagpur.",
+      "photos": [
+        {
+          "src": "assets/photos/dissemination-workshop/iit-kharagpur-01.jpg",
+          "caption": "Stakeholder Interaction and Knowledge Dissemination Workshop",
+          "village": "IIT Kharagpur",
+          "date": "14 Oct 2026"
+        },
+        {
+          "src": "assets/photos/dissemination-workshop/iit-kharagpur-02.jpg",
+          "caption": "Stakeholder Interaction and Knowledge Dissemination Workshop",
+          "village": "IIT Kharagpur",
+          "date": "14 Oct 2026"
+        },
+        {
+          "src": "assets/photos/dissemination-workshop/iit-kharagpur-03.jpg",
+          "caption": "Stakeholder Interaction and Knowledge Dissemination Workshop",
+          "village": "IIT Kharagpur",
+          "date": "14 Oct 2026"
+        },
+        {
+          "src": "assets/photos/dissemination-workshop/iit-kharagpur-04.jpg",
+          "caption": "Stakeholder Interaction and Knowledge Dissemination Workshop",
+          "village": "IIT Kharagpur",
+          "date": "14 Oct 2026"
+        }
+      ]
+    },
+    "follow-up-visits": {
+      "title": "Follow-up visits",
+      "description": "Visit to the mushroom cultivation unit of Maa Saraswati Women's SHG, Gundihudi GP, Samakhunta.",
+      "photos": [
+        {
+          "src": "assets/photos/follow-up-visits/dangar-sahi-gundihudi-gp-samakhunta-01.jpg",
+          "caption": "Signboard of the OIIPCRA mushroom cultivation unit, Maa Saraswati WSHG",
+          "village": "Dangar Sahi, Gundihudi GP, Samakhunta",
+          "date": "30 Oct 2026"
+        }
+      ]
+    },
+    "technologies": {
+      "title": "Technologies demonstrated",
+      "description": "Agro-food processing and solar energy technologies from IIT Kharagpur presented at the inception workshop.",
+      "photos": [
+        {
+          "src": "assets/photos/technologies/presented-at-the-inception-workshop-01.jpg",
+          "caption": "Adapted fruit pulper",
+          "village": "Presented at the inception workshop",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/technologies/presented-at-the-inception-workshop-02.jpg",
+          "caption": "Refractance window dryer",
+          "village": "Presented at the inception workshop",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/technologies/presented-at-the-inception-workshop-03.jpg",
+          "caption": "Ohmic heating oven",
+          "village": "Presented at the inception workshop",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/technologies/presented-at-the-inception-workshop-04.jpg",
+          "caption": "Scraped surface heat exchanger",
+          "village": "Presented at the inception workshop",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/technologies/presented-at-the-inception-workshop-05.jpg",
+          "caption": "Potato conditioner",
+          "village": "Presented at the inception workshop",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/technologies/presented-at-the-inception-workshop-06.jpg",
+          "caption": "Micro Solar Dome",
+          "village": "Presented at the inception workshop",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/technologies/presented-at-the-inception-workshop-07.jpg",
+          "caption": "LED lighting system",
+          "village": "Presented at the inception workshop",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/technologies/presented-at-the-inception-workshop-08.jpg",
+          "caption": "Off-grid solar system for households",
+          "village": "Presented at the inception workshop",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/technologies/presented-at-the-inception-workshop-09.jpg",
+          "caption": "1W LED study lamp",
+          "village": "Presented at the inception workshop",
+          "date": "11 Mar 2026"
+        },
+        {
+          "src": "assets/photos/technologies/presented-at-the-inception-workshop-10.jpg",
+          "caption": "Disaster management kit",
+          "village": "Presented at the inception workshop",
+          "date": "11 Mar 2026"
+        }
+      ]
+    }
+  }
+}
