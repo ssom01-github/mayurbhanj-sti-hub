@@ -1,8 +1,8 @@
 # Mayurbhanj STI Hub website
 
 Project website for the DST-funded study in Mayurbhanj district, Odisha (IIT Kharagpur).
-It has eight tabs: Introduction, Secondary Data, Field Observation, Workshops,
-Follow-up Visits, Challenges & Opportunities, Conclusion & Future Work, and Appendix.
+It has nine tabs: Introduction, Secondary Data, Field Observation, Workshops,
+Follow-up Visits, Challenges & Opportunities, Tribal Knowledge System, Conclusion & Future Work, and Appendix.
 
 The site is plain HTML, CSS and JavaScript, with **no build step and nothing to install**.
 All the text is in Markdown files, so team members can update content without touching code.
