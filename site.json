@@ -4,7 +4,7 @@
   "funder": "SEED Division, Department of Science and Technology (DST), Government of India, under the STI Hubs for Development of Scheduled Tribe Communities programme",
   "institute": "Indian Institute of Technology Kharagpur, with Mayurbhanj Biological Research (MBR), Baripada, as NGO partner",
   "team": "Principal Investigator: Dr. Sayak Roychowdhury (ISE) · Joint PI: Prof. Bhagirath Behera (HSS) · Co-PIs: Prof. Pulak Mishra (HSS), Prof. Soumya Kanti Ghosh (CSE) · Dr. Pritha Datta (Rekhi Centre, RCoESoH) · Project staff: Anuj Yadav, Somrupa Sarkar, Sakir Laskar, Bikram Mohanty, Suresh Das",
-  "lastUpdated": "17 December 2026",
+  "lastUpdated": "22 December 2026",
   "tabs": [
     {
       "id": "introduction",
@@ -35,6 +35,11 @@
       "id": "challenges",
       "label": "Challenges & Opportunities",
       "file": "content/07-challenges-opportunities.md"
+    },
+    {
+      "id": "tribal-knowledge",
+      "label": "Tribal Knowledge System",
+      "file": "content/10-tribal-knowledge.md"
     },
     {
       "id": "conclusion",
